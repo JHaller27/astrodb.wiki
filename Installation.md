@@ -12,9 +12,8 @@ In the above scenario, if AstroDB had its own venv (and the "other tool" could/s
 
 _It's assumed that AstroDB will be installed on Linux (tested on Ubuntu 18.04) using the terminal._
 
-1. Clone or download this repository
-1. From the `astrodb` directory
-   * Run the following commands...
+1. Clone or download this repository.
+1. From the cloned/downloaded directory, run the following commands...
      * `astrodb$ python3.7 -m venv venv`
        * This creates the virtual environment, and sets it up to use Python3.7.
      * `astrodb$ ln -s venv/bin/activate activate`
@@ -27,3 +26,5 @@ _It's assumed that AstroDB will be installed on Linux (tested on Ubuntu 18.04) u
    * Or if you're lazy, instead run
 `astrodb$ python3.7 -m venv venv && ln -s venv/bin/activate activate && . activate && pip install -r requirements.txt`
      * This will run all of the above commands, but stop if any command encounters an error.
+     * Do not run this command if you have already run the previous commands. It probably isn't a problem, but I'm still going to label it as "undefined behavior".
+1. Run AstroDB scripts with `astrodb/src$ python <filename>.py` (or with `astrodb/src$ python3.7 <filename>.py` **if not using a venv**).
