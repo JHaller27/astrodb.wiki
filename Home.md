@@ -4,6 +4,7 @@ Welcome to the AstroDB wiki!
 
 * [Installation](./Installation)
 * [Usage](./Usage)
+* [Tutorials](./Tutorials) _(useful links for AstroDB development)_
 
 **A note about instruction format:**
 
