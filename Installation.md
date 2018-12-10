@@ -27,4 +27,4 @@ _It's assumed that AstroDB will be installed on Linux (tested on Ubuntu 18.04) u
 `astrodb$ python3.7 -m venv venv && ln -s venv/bin/activate activate && . activate && pip install -r requirements.txt`
      * This will run all of the above commands, but stop if any command encounters an error.
      * Do not run this command if you have already run the previous commands. It probably isn't a problem, but I'm still going to label it as "undefined behavior".
-1. Run AstroDB scripts with `astrodb/src$ python <filename>.py` (or with `astrodb/src$ python3.7 <filename>.py` **if not using a venv**). For more detailed usage information, see [wiki/Usage](../Usage)
+1. Run AstroDB scripts with `astrodb/src$ python <filename>.py` (or with `astrodb/src$ python3.7 <filename>.py` **if not using a venv**). For more detailed usage information, see [wiki/Usage](./Usage)
