@@ -22,9 +22,9 @@ _It's assumed that AstroDB will be installed on Linux (tested on Ubuntu 18.04) u
        * This actually activates the venv. Warning: While the venv is activated, your terminal will act like the default python version is 3.7 rather than 2.0, and the only "installed" modules are those required for AstroDB.
      * `astrodb$ pip install -r requirements.txt`
        * This installs all python modules needed to run AstroDB tools.
-       * **If not using a venv**, run ONLY this command as `astrodb$ pip3 install -r requirements.txt`
+       * **If not using a venv**, run ONLY this command as `$ pip3 install -r requirements.txt`
    * Or if you're lazy, instead run
 `astrodb$ python3.7 -m venv venv && ln -s venv/bin/activate activate && . activate && pip install -r requirements.txt`
      * This will run all of the above commands, but stop if any command encounters an error.
      * Do not run this command if you have already run the previous commands. It probably isn't a problem, but I'm still going to label it as "undefined behavior".
-1. Run AstroDB scripts with `astrodb/src$ python <filename>.py` (or with `astrodb/src$ python3.7 <filename>.py` **if not using a venv**).
+1. Run AstroDB scripts with `astrodb/src$ python <filename>.py` (or with `astrodb/src$ python3.7 <filename>.py` **if not using a venv**). For more detailed usage information, see [wiki/Usage](../Usage)
