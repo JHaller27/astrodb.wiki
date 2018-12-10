@@ -16,8 +16,13 @@ _It's assumed that AstroDB will be installed on Linux (tested on Ubuntu 18.04) u
 1. From the `astrodb` directory
    * Run the following commands...
      * `astrodb$ python3.7 -m venv venv`
+       * This creates the virtual environment, and sets it up to use Python3.7.
      * `astrodb$ ln -s venv/bin/activate activate`
+       * This creates a handy shortcut to the script used to activate the venv.
      * `astrodb$ . activate`
+       * This actually activates the venv. Warning: While the venv is activated, your terminal will act like the default python version is 3.7 rather than 2.0, and the only "installed" modules are those required for AstroDB.
      * `astrodb$ pip install -r requirements.txt`
+       * This installs all python modules needed to run AstroDB tools.
    * Or if you're lazy, instead run
 `astrodb$ python3.7 -m venv venv && ln -s venv/bin/activate activate && . activate && pip install -r requirements.txt`
+     * This will run all of the above commands, but stop if any command encounters an error
