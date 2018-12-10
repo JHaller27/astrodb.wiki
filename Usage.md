@@ -1,6 +1,6 @@
 ## How to run scripts
 
-After completing [installation](../Installation), there are a few ways to run python scripts:
+After completing [installation](./Installation), there are a few ways to run python scripts:
 1. If using a venv, make sure you've first activated the venv with `astrodb$ . activate`, then use...
    * `astrodb/src$ ./<filename>.py` or...
    * `astrodb/src$ python <filename>.py`.
