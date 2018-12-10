@@ -1,0 +1,23 @@
+Before you install, there's one important consideration: virtual environment or global environment? This guide will lead you through the virtual environment setup, but should also give you the information you need to setup your own global environment if you so choose.
+
+### Why Virtual Environment?
+
+A python virtual environment ("venv") ensures the project's dependencies and requirements are managed separate from those of other projects.
+
+Consider this scenario: the AstroPy python module is an important part of AstroDB. If AstroPy updates something important (such as the name of a particular function), what happens? Well, nothing happens until you update your AstroPy installation. In this hypothetical scenario, you've been using AstroDB for a couple years but you find another tool that does some other neat trick! Thing is, this other tool also requires AstroPy, but the newest version. Since the function name that changed is used in AstroDB, it now no longer works. Only the new version of AstroPy works with the other tool, but only the older version works with AstroDB and you really don't feel like updating AstroDB. You're now stuck.
+
+In the above scenario, if AstroDB had its own venv (and the "other tool" could/should also have its own venv), then all of its requirements would be kept separate. So even if AstroPy needed to be updated in a way that would break AstroDB, the venv would keep that update completely separate from AstroDB. Or vice-versa, if AstroDB requires a newer version of a module which would break a tool you already have, a venv prevents your AstroDB installation from affecting other tools and their dependencies.
+
+## Actual Installation
+
+_It's assumed that AstroDB will be installed on Linux (tested on Ubuntu 18.04) using the terminal._
+
+1. Clone or download this repository
+1. From the `astrodb` directory
+   * Run the following commands...
+     * `astrodb$ python3.7 -m venv venv`
+     * `astrodb$ ln -s venv/bin/activate activate`
+     * `astrodb$ . activate`
+     * `astrodb$ pip install -r requirements.txt`
+   * Or if you're lazy, instead run
+`astrodb$ python3.7 -m venv venv && ln -s venv/bin/activate activate && . activate && pip install -r requirements.txt`
