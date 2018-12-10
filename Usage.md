@@ -12,7 +12,7 @@ After completing installation, there are a few ways to run python scripts:
 
 ### `mass_add_mongo.py`
 
-At present, the only script available (`mass_add_mongo.py`) reads a fits file
+Reads a fits file
 (via [AstroPy](http://www.astropy.org/astropy-tutorials/FITS-tables.html))
 and dumps all records in the file's table to a MongoDB server (via [PyMongo](https://api.mongodb.com/python/current/)).
 
