@@ -7,6 +7,14 @@ Although geospatial data may be stored as "legacy coordinates", it is recommende
 <field>: { type: <GeoJSON type> , coordinates: <coordinates> }
 ```
 
+**field**
+
+This is simply the name of the GeoJSON object within a Document. While nothing more is required for Geospatial queries to work, the following query will improve the performance of future Geospatial queries that use this field:
+```
+db.collection.createIndex({ <field>: "2dsphere" })
+```
+`"2dsphere"` has a number of potential replacements, but this is the most useful value for us.
+
 **type**
 
 The `type` field must be one of a [few specified types](https://docs.mongodb.com/manual/reference/geojson/), but the two most potentially useful for this project are:
@@ -42,3 +50,5 @@ db.collection.find({ <field>:
     }
 })
 ```
+
+The `<field>` here must match the `<field>` of a GeoJSON object.
