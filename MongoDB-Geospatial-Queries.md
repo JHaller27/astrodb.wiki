@@ -36,6 +36,7 @@ While the GeoJSON coordinates format (helpfully) follows the same order as RA/DE
 def hour2degree(ra):
     return (ra - 24) * 15 if ra > 12 else ra * 15
 ```
+A similar function may be written to additionally (or optionally) accommodate minutes and seconds as well as hours.
 
 ## Querying
 
