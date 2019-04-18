@@ -1,10 +1,12 @@
-# Easy Installation
+# AstroDB Installation
+
+## Easy Installation
 
 Run the command `astrodb$ . setup` in the terminal.
 
-Done! Time to move on to [Usage](./Usage).
+Done! Time to move on to [MongoDB Guide](./mongodb-guide).
 
-# DIY Installation
+## DIY Installation
 
 Before you install, there's one important consideration: virtual environment or global environment? This guide will lead you through the virtual environment setup, but should also give you the information you need to setup your own global environment if you so choose.
 
