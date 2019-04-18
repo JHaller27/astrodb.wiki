@@ -1,10 +1,18 @@
+# MongoDB Installation
+
+If you are using a locally hosted MongoDB server, check out the [official installation and run guide](https://docs.mongodb.com/manual/installation/) and follow the guide for your operating system.
+
+Alternatively, you can use [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) for a cloud-hosted database (just keep in mind that the free servers are great for testing things, but likely do not have the storage capacity required for use with AstroDB).
+
+Finally, [MongoDB Compass](https://www.mongodb.com/products/compass) is the official tool for browsing a MongoDB database. It works with either locally hosted or remote instances.
+
 # AstroDB Installation
 
 ## Easy Installation
 
 Run the command `astrodb$ . setup` in the terminal.
 
-Done! Time to move on to [MongoDB Guide](./mongodb-guide).
+If you already have MongoDB installed, then you're done!
 
 ## DIY Installation
 
