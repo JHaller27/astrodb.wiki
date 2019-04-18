@@ -8,6 +8,8 @@ Finally, [MongoDB Compass](https://www.mongodb.com/products/compass) is the offi
 
 # AstroDB Installation
 
+First, make sure you've [downloaded](https://github.com/JHaller27/astrodb/releases) or cloned this repository.
+
 ## Easy Installation
 
 Run the command `astrodb$ . setup` in the terminal.
