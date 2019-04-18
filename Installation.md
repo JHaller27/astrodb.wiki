@@ -12,7 +12,7 @@ Finally, [MongoDB Compass](https://www.mongodb.com/products/compass) is the offi
 
 Run the command `astrodb$ . setup` in the terminal.
 
-If you already have MongoDB installed, then you're done!
+If you already have MongoDB installed, then you're done! Move on to [Usage](./usage) for information on how to use AstroDB.
 
 ## DIY Installation
 
