@@ -2,7 +2,7 @@
 
 Run the command `astrodb$ . setup` in the terminal.
 
-Done!
+Done! Time to move on to [Usage](./Usage).
 
 # DIY Installation
 
