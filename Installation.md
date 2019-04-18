@@ -1,3 +1,11 @@
+# Easy Installation
+
+Run the command `astrodb$ . setup` in the terminal.
+
+Done!
+
+# DIY Installation
+
 Before you install, there's one important consideration: virtual environment or global environment? This guide will lead you through the virtual environment setup, but should also give you the information you need to setup your own global environment if you so choose.
 
 ### Why Virtual Environment?
