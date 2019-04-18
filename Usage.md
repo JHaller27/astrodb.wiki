@@ -33,5 +33,6 @@ _Note: Can be displayed in a terminal with the `-h` or `--help` arguments._
 | `-s, --sep <float>` | The maximum separation (in arc seconds) required for two objects to be merged (defaults to 0.0). Objects whose coordinates are below this threshold will be considered the same object and will be stored in the same Document. | `--sep 10` or `-s 5.243157` |
 | `-f, --format <text>` | Format of the source file (defaults to "fits"). Must be "fits" or one of the [supported ascii file types](http://docs.astropy.org/en/stable/io/ascii/index.html#supported-formats). | `--format fits` or <br> `-f sextractor` |
 | `--delim <text>` | Delimiter used when parsing an ascii file. If not specified, will use the default delimiter for the specified format type. | `--delim " "` for spaces, or <br> `--delim "\t"` for tabs |
+| `--coords "<RA>, <DEC>"` | Names of the fields containing the RA and DEC fields in the source file (defaults to "RA, DEC"). | `--coords "ra, dec"` or <br> --coords "hRA, hDEC"` |
 
 </div>
